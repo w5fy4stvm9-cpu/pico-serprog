@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the [stacksmashing](https://github.com/stacksmashing) project's [pico-serprog](https://github.com/stacksmashing/pico-serprog). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original GPL-3.0 license is kept unchanged.
+
 # pico-serprog
 
 This is a basic flashrom/serprog compatible SPI flash reader/writer for the Raspberry Pi Pico.
